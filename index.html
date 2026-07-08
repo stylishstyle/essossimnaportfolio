@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon portfolio - Acceuil</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header>
+        <h3 class="header">Ingénieur Infrastructure et web</h3>
+        <nav class="navigation">
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="#ParcoursPro">À propos</a></li>
+                <li><a href="#competences">Compétences</a></li>
+                <li><a href="projects.html">Projets</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!--Section Hero-->
+        <section class="hero">
+            <h1 style="color: #0d2d63;">Ingénieur Systèmes, Réseaux & <span class="DWeb">Développeur Web</span></h1>
+            <p class="descriptif1" style="font-size:larger">Spécialisé dans l'architecture d'infrastructure critique et
+                le développement d'interfaces performantes. Ma démarche allie rigueur technique, maintenance proactive et 
+                optimisation continue pour des systèmes résilients.
+            </p>
+            <div class="divBouton">
+                <button class="ProjetsRecents visuel"><a href="#projetsRecents">Mes projets récents</a></button>
+                <button class="MeContacter visuel"><a href="#contact">Me contacter</a></button>
+            </div>
+        </section>
+
+        <div class="separateur">
+            <p style="color: white;">Lorem ipsum elit. Quos molestias, earum aliquid magni repellendu</p>
+        </div>
+
+        <!--Section A propos-->
+        <section class="parcours recent" id="ParcoursPro">
+
+            <!-- Colonne gauche. Elle est nommee ainsi afin de se retrouver facilement dans le CSS. C'est pour afficher les textes en colonne dans le css -->
+            <div class="gauche">
+                <h2>Parcours Professionnel</h2>
+                <div class="ligne"></div>
+            </div>
+
+            <!-- Colonne droite. Elle est nommee ainsi afin de pouvoir afficher les textes en colonne dans le css -->
+            <div class="droite">
+                <p style="font-size:larger">
+                    Avec plus de <strong>5 ans d'expérience</strong>, j'ai consolidé
+                    une expertise polyvalente en administration système et réseau.
+                    Mon parcours m'a permis d'intervenir sur des infrastructures
+                    complexes, assurant la maintenance hardware et logicielle dans
+                    des environnements exigeants.
+                </p>
+
+                <div class="cartes">
+                    <article class="carte">
+                        <h3>Administration & VoIP</h3>
+                        <p>
+                            Gestion de parcs informatiques et déploiement de solutions
+                            de téléphonie sur IP (VoIP) pour entreprises.
+                        </p>
+                    </article>
+
+                    <article class="carte">
+                        <h3>Maintenance Proactive</h3>
+                        <p>
+                            Monitoring, diagnostics réseau et résolution
+                            d'incidents critiques (L1 à L3).
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!--Section compétences-->
+        <section class="expertise" id="competences">
+            <h2 style="font-size: 30px;">Expertise Technique</h2>
+            <p class="intro">Un ensemble de compétences structurées pour des solutions IT bout-en-bout.</p>
+            <div class="conteneur">
+                <article class="bloc">
+                    <small>INFRASTRUCTURE</small>
+                    <h3>Réseaux et Systèmes</h3>
+                    <div class="tags">
+                        <span>Windows Server</span>
+                        <span>Linux/Unix</span>
+                        <span>Virtualisation</span>
+                        <span>Configuration LAN/WAN</span>
+                    </div>
+                </article>
+
+                <article class="bloc">
+                    <small>SÉCURITÉ</small>
+                    <h3>Sécurité & Gouvernance IT</h3>
+                    <div class="tags">
+                        <span>Firewalling</span>
+                        <span>VPN / SSL</span>
+                        <span>Audit Sécurité</span>
+                        <span>RGPD Compliance</span>
+                    </div>
+                </article>
+
+                <article class="bloc">
+                    <small>DÉVELOPPEMENT</small>
+                    <h3>Front-end Engineering</h3>
+                    <div class="tags">
+                        <span>HTML sémantique</span>
+                        <span>CSS responsive</span>
+                        <span>JavaScript</span>
+                        <span>Tailwind CSS</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!--Section Projets récents-->
+        <section class="recent">
+            <h2 id="projetsRecents">Réalisations de projets récents</h2>
+            <p class="intro">Aperçu de mes interventions techniques significatives.</p>
+
+            <div class="galerie">
+                <figure>
+                    <img src="assets/images/Migration_Cloud_Hybride.png" alt="Migration Cloud Hybride">
+                    <small class="tiny">INFRASTRUCTURE</small>
+                    <figcaption>Migration Cloud Hybride</figcaption>
+                    <small>Déploiement d'une solution hybride sécurisée pour un parc de 150 postes.</small>
+                </figure>
+
+                <figure>
+                    <img src="assets/images/Dashboard_de_Monitoring.png" alt="Dashboard de Monitoring">
+                    <small class="tiny">DEVELOPPEMENT</small>
+                    <figcaption>Dashboard de Monitoring</figcaption>
+                    <small>Interface de supervision en temps réel des flux réseau locaux (React/Node).</small>
+                </figure>
+            </div>
+        </section>
+
+        <!--SECTION CONTACT-->
+        <section class="contact" id="contact">
+            <h2 style="font-size: 30px;">Démarrer une Collaboration</h2>
+            <p class="introContact">
+                Une question technique ou un projet à discuter ?
+                Envoyez-moi un message via le formulaire ci-dessous.
+            </p>
+
+            <form>
+                <div class="ligne1">
+                    <div class="champ">
+                        <label for="nom"> NOM COMPLET</label>
+                        <input type="text" id="nom" placeholder="Ex : Bertino Style">
+                    </div>
+
+                    <div class="champ">
+                        <label for="email">ADRESSE EMAIL</label>
+                        <input type="email" id="email" placeholder="bertinostyle@entreprise.com">
+                    </div>
+                </div>
+
+                <div class="champ">
+                    <label for="message"> MESSAGE </label>
+                    <textarea id="message" placeholder="Décrivez votre besoin..."></textarea>
+                </div>
+
+                <button type="submit" class="envoyer">▷ Envoyer le message</button>
+                
+            </form>
+        </section>
+
+    </main>
+    <footer>
+        <p style="color: #6b7280;">Ingénieur Systèmes, Réseaux & <span class="DWeb">Développeur Web</span></p>
+        <p style="color: #6b7280;">© 2026 Ingénieur Systèmes & Réseaux | Développeur web . Tous droits réservés.</p>
+    </footer>
+    <script src="js/app.js"></script>
+</body>
+
+</html>
